@@ -1,0 +1,13 @@
+{
+  "rho": 0.5,
+  "delta": 0.0,
+  "bid_delta": 0.0,
+  "bid_theta": 1.75,
+  "val_profit": {
+    "No overbooking": 2977.4874333333323,
+    "Accept everything": 3346.0226833333318,
+    "Fixed limit (+50%)": 3922.3754500000014,
+    "Expected shows (d=+0.00)": 4106.049699999998,
+    "Bid price (d=+0.00, th=1.75)": 4134.121233333333
+  }
+}
