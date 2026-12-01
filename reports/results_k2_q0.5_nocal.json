@@ -1,0 +1,131 @@
+{
+  "tag": "k2_q0.5_nocal",
+  "kappa": 2.0,
+  "capacity": {
+    "City Hotel": 60,
+    "Resort Hotel": 34
+  },
+  "calibrated": false,
+  "test_days": 184,
+  "oracle_profit_per_day": 6371.22070652174,
+  "table": [
+    {
+      "policy": "No overbooking",
+      "profit_per_day": 3943.3875543478266,
+      "pct_of_oracle": 61.893752170777525,
+      "walked_per_day": 0.0,
+      "empty_rooms_per_day": 18.66304347826087,
+      "accepted_per_day": 46.78260869565217
+    },
+    {
+      "policy": "Accept everything",
+      "profit_per_day": 5719.6770108695655,
+      "pct_of_oracle": 89.77364424080871,
+      "walked_per_day": 3.777173913043478,
+      "empty_rooms_per_day": 4.565217391304348,
+      "accepted_per_day": 71.46739130434783
+    },
+    {
+      "policy": "Fixed limit (+70%)",
+      "profit_per_day": 5923.898804347826,
+      "pct_of_oracle": 92.97902360035928,
+      "walked_per_day": 1.5054347826086956,
+      "empty_rooms_per_day": 5.114130434782608,
+      "accepted_per_day": 68.06521739130434
+    },
+    {
+      "policy": "Expected shows (d=+0.15)",
+      "profit_per_day": 5931.809782608696,
+      "pct_of_oracle": 93.10319098719573,
+      "walked_per_day": 1.065217391304348,
+      "empty_rooms_per_day": 5.3478260869565215,
+      "accepted_per_day": 67.2336956521739
+    },
+    {
+      "policy": "Bid price (d=+0.10, th=1.50)",
+      "profit_per_day": 5955.73179347826,
+      "pct_of_oracle": 93.47866080642639,
+      "walked_per_day": 0.5706521739130435,
+      "empty_rooms_per_day": 5.9021739130434785,
+      "accepted_per_day": 63.21195652173913
+    },
+    {
+      "policy": "DQN agent (mean of 3 seeds)",
+      "profit_per_day": 5960.248315217391,
+      "pct_of_oracle": 93.54955023165864,
+      "walked_per_day": 0.5,
+      "empty_rooms_per_day": 6.67572463768116,
+      "accepted_per_day": 63.36231884057972
+    }
+  ],
+  "strongest_baseline_by_validation": "Bid price (d=+0.10, th=1.50)",
+  "baseline_params": {
+    "rho": 0.7,
+    "delta": 0.15,
+    "bid_delta": 0.1,
+    "bid_theta": 1.5
+  },
+  "dqn_seed_profit_per_day": {
+    "1": 5883.325543478261,
+    "2": 6012.060326086957,
+    "42": 5985.3590760869565
+  },
+  "dqn_seed_mean_sd": [
+    5960.248315217392,
+    55.474160933497465
+  ],
+  "dqn_minus_strongest": {
+    "mean": 4.516521739130437,
+    "ci95": [
+      -30.574745923913095,
+      38.113774909420144
+    ],
+    "per_hotel": {
+      "City Hotel": 39.01061594202902,
+      "Resort Hotel": -29.977572463768144
+    }
+  },
+  "dqn_minus_each_baseline": {
+    "No overbooking": {
+      "mean": 2016.8607608695652,
+      "ci95": [
+        1858.9135371376813,
+        2177.3537115036233
+      ],
+      "seeds_better": 3
+    },
+    "Accept everything": {
+      "mean": 240.57130434782613,
+      "ci95": [
+        109.05725362318852,
+        382.1293546195652
+      ],
+      "seeds_better": 3
+    },
+    "Fixed limit (+70%)": {
+      "mean": 36.34951086956518,
+      "ci95": [
+        -23.499721920289883,
+        99.11938541666669
+      ],
+      "seeds_better": 2
+    },
+    "Expected shows (d=+0.15)": {
+      "mean": 28.438532608695596,
+      "ci95": [
+        -13.46605525362328,
+        73.10542572463768
+      ],
+      "seeds_better": 2
+    },
+    "Bid price (d=+0.10, th=1.50)": {
+      "mean": 4.516521739130437,
+      "ci95": [
+        -30.574745923913095,
+        38.113774909420144
+      ],
+      "seeds_better": 2
+    }
+  },
+  "n_seeds": 3
+}
