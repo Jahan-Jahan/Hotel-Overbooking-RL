@@ -1,0 +1,7 @@
+# Versions this project was developed and tested with; newer minor versions should work.
+gymnasium>=1.0,<2
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+httpx>=0.27,<1
+python-dotenv>=1.0,<2
